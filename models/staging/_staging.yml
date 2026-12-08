@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_hmda__applications
+    description: "One row per HMDA loan record, with typed fields and readable labels."
+    columns:
+      - name: action_taken
+        description: "Final outcome of the application (1-8)."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8]
+                quote: false
+      - name: loan_type_desc
+        description: "Conventional, FHA, VA, or USDA."
+        data_tests:
+          - not_null

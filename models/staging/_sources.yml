@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: hmda
+    description: "Public HMDA loan application records, Washington State, 2025 home purchase loans."
+    database: PC_DBT_DB
+    schema: PUBLIC
+    tables:
+      - name: HMDA_WA_2025

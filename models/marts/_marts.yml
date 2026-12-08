@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: mart_application_funnel
+    description: "Application funnel by county and loan type: volumes and origination, withdrawal, and denial rates."
+    columns:
+      - name: applications
+        description: "Applications with a final decision or outcome (action_taken 1-5)."
+        data_tests:
+          - not_null
